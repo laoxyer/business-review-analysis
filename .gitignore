@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+*.ipynb
+*.parquet
+*.jsonl
+*.jsonl.gz
+hasil_analisis/
+hasil_amazon_beauty/
